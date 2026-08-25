@@ -32,7 +32,7 @@ function Projects() {
             description: "A responsive website built with CSS.",
             tech: "HTML, CSS",
             category: "CSS",
-            image: "/images/css-project.png",
+              image: "/images/in-progress.png",
             github: "https://github.com/yourusername/css-project",
             live: "https://yourusername.github.io/css-project",
              status: "In Progress"
@@ -42,7 +42,7 @@ function Projects() {
             description: "A simple app to manage daily tasks.",
             tech: "JavaScript",
             category: "JavaScript",
-            image: "/images/todo.png",
+               image: "/images/in-progress.png",
             github: "https://github.com/yourusername/todo-app",
             live: "https://yourusername.github.io/todo-app",
             status: "In Progress"
