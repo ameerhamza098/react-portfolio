@@ -2,14 +2,13 @@ function ProjectCard({ title, description, tech, github, live, image, status }) 
     return (
         <div className="project-card">
 
-            {image && (
-                <img
-                    src={image}
-                    alt={`${title} project`}
-                    className="project-image"
-                />
-            )}
-
+{image && (
+    <img
+        src={`${import.meta.env.BASE_URL}${image.replace(/^\//, "")}`}
+        alt={`${title} project`}
+        className="project-image"
+    />
+)}
             <div className="project-content">
 
                 <h3>{title}</h3>

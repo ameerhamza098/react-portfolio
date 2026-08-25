@@ -23,8 +23,8 @@ function Projects() {
             tech: "React",
             category: "React",
             image: "/images/react-portfolio.png",
-            github: "https://github.com/yourusername/react-portfolio",
-            live: "https://yourusername.github.io/react-portfolio",
+            github: "https://github.com/ameerhamza098/react-portfolio",
+            live: "https://ameerhamza098.github.io/react-portfolio/",
               status: "Completed"        
         },
         {
