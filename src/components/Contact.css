@@ -1,73 +1,115 @@
 .contact {
-    padding: 60px 20px;
+    padding: 90px 20px;
     text-align: center;
 }
 
 .contact h2 {
-    margin-bottom: 30px;
-    font-size: 32px;
+    margin-bottom: 40px;
+    font-size: 36px;
+    color: #0f172a;
+    font-weight: 800;
+    position: relative;
 }
 
+/* Heading underline */
+.contact h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #2563eb;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* Form */
 .contact form {
     max-width: 600px;
     margin: 0 auto;
+    padding: 35px;
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 18px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.07);
 }
 
+/* Inputs */
 .contact input,
 .contact textarea {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #555;
-    border-radius: 6px;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
     font-size: 16px;
     box-sizing: border-box;
     font-family: inherit;
+    outline: none;
+    background: #f8fafc;
+    color: #0f172a;
+    transition: 0.3s ease;
 }
 
+/* Input focus */
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #2563eb;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Textarea */
 .contact textarea {
     min-height: 150px;
     resize: vertical;
 }
 
+/* Submit button */
 .contact button {
-    padding: 12px;
+    padding: 13px;
     border: none;
-    border-radius: 6px;
+    border-radius: 8px;
     cursor: pointer;
     font-size: 16px;
-    background: #222;
+    font-weight: 600;
+    background: #2563eb;
     color: white;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .contact button:hover {
-    opacity: 0.8;
+    background: #1d4ed8;
     transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
 }
 
+/* Messages */
 .contact form p {
     margin: 0;
 }
 
 .contact .error {
-    color: #d32f2f;
+    color: #dc2626;
 }
 
 .contact .success {
-    color: #2e7d32;
+    color: #16a34a;
 }
 
 /* Mobile */
-
 @media (max-width: 768px) {
+
     .contact {
-        padding: 50px 20px;
+        padding: 60px 20px;
     }
 
     .contact h2 {
-        font-size: 28px;
+        font-size: 30px;
+    }
+
+    .contact form {
+        padding: 25px 20px;
     }
 }

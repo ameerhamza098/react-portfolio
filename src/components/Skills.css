@@ -1,35 +1,63 @@
 .skills {
-    padding: 60px 20px;
-    max-width: 700px;
+    padding: 90px 20px;
+    max-width: 800px;
     margin: auto;
 }
 
 .skills h2 {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 45px;
+    font-size: 36px;
+    color: #0f172a;
+    font-weight: 800;
+    position: relative;
+}
+
+/* Heading underline */
+.skills h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #2563eb;
+    margin: 12px auto 0;
+    border-radius: 5px;
 }
 
 .skill {
-    margin-bottom: 20px;
+    margin-bottom: 28px;
 }
 
 .skill-info {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 8px;
+    align-items: center;
+    margin-bottom: 10px;
 }
 
+.skill-info span:first-child {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.skill-info span:last-child {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+/* Skill background */
 .skill-bar {
     width: 100%;
-    height: 10px;
-    background: #ddd;
+    height: 11px;
+    background: #e2e8f0;
     border-radius: 10px;
     overflow: hidden;
 }
 
+/* Progress */
 .skill-progress {
     height: 100%;
-    background: #333;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
     border-radius: 10px;
     transition: width 0.5s ease;
 }
@@ -37,6 +65,15 @@
 /* Mobile */
 @media (max-width: 768px) {
     .skills {
-        padding: 50px 20px;
+        padding: 60px 20px;
+    }
+
+    .skills h2 {
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+
+    .skill {
+        margin-bottom: 24px;
     }
 }

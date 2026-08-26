@@ -79,7 +79,13 @@ function Projects() {
                 >
                     HTML
                 </button>
-
+<button
+                    type="button"
+                    className={filter === "React" ? "active" : ""}
+                    onClick={() => setFilter("React")}
+                >
+                    React
+                </button>
                 <button
                     type="button"
                     className={filter === "CSS" ? "active" : ""}
@@ -96,13 +102,7 @@ function Projects() {
                     JavaScript
                 </button>
 
-                <button
-                    type="button"
-                    className={filter === "React" ? "active" : ""}
-                    onClick={() => setFilter("React")}
-                >
-                    React
-                </button>
+                
 
             </div>
 
